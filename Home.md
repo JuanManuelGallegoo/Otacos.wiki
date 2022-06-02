@@ -10,7 +10,7 @@ Cristian Camilo Quiceno Durango,<br>
 Jheison Usuga Flórez,
 
 
-## Problemática:
+##Problemática:
 Pocas opciones de sabores que sufren los habitantes de la comunidad educativa respecto a platos típicos internacionales.
 
 ##Objetivos:
