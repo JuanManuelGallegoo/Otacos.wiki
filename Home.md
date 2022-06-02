@@ -10,10 +10,10 @@ Cristian Camilo Quiceno Durango,<br>
 Jheison Usuga Flórez,
 
 
-##Problemática:
+## Problemática:
 Pocas opciones de sabores que sufren los habitantes de la comunidad educativa respecto a platos típicos internacionales.
 
-##Objetivos:
+## Objetivos:
 Elaborar tacos de buena calidad, dando a conocer un producto nuevo para todos los habitantes que deseen consumir estos alimentos.
 
 ## Alcance:
