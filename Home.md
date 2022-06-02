@@ -19,4 +19,5 @@ Integrantes de la comunidad educativa y demás habitantes del sector.
 ### Modelo entidad-relación:
 https://github.com/JuanManuelGallegoo/Otacos/projects/1#column-18736468
 
-### Base de datos: braxmfpqjse7a5lflaik-mysql.services.clever-cloud.com
+### Base de datos: 
+braxmfpqjse7a5lflaik-mysql.services.clever-cloud.com
