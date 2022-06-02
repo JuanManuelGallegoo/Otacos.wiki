@@ -10,13 +10,13 @@ Cristian Camilo Quiceno Durango,<br>
 Jheison Usuga Flórez,
 
 
-Problemática:
+## Problemática:
 Pocas opciones de sabores que sufren los habitantes de la comunidad educativa respecto a platos típicos internacionales.
 
-Alcance:
+## Alcance:
 Integrantes de la comunidad educativa y demás habitantes del sector.
 
-Modelo entidad-relación:
+### Modelo entidad-relación:
 https://github.com/JuanManuelGallegoo/Otacos/projects/1#column-18736468
 
-Base de datos: braxmfpqjse7a5lflaik-mysql.services.clever-cloud.com
+### Base de datos: braxmfpqjse7a5lflaik-mysql.services.clever-cloud.com
