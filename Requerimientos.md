@@ -1,0 +1,2 @@
+Requerimientos:
+Tortillas, Carne de res, cerdo, pollo. Tomate. Cebolla. Lechuga. Salsas(tomate, rosada, picante, mostaza, mayonesa, et). Aguacate. Bebidas(limoná, jugos en leche o agua, gaseosas, cervezas, etc). Acompañamiento(pan, frijoles, ensalada de frutas, etc).
