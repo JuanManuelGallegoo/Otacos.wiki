@@ -2,9 +2,9 @@ Welcome to the Otacos wiki!
 
 # Integrantes:
 Juan Manuel Gallego Casas, <br>
-Juan Felipe Pardo Tamayo,
-Cristian Camilo Quiceno Durango,
-Jheison Usuga Flórez,# 
+Juan Felipe Pardo Tamayo, <br>
+Cristian Camilo Quiceno Durango,<br>
+Jheison Usuga Flórez,
 
 Nombre del proyecto:
 Otacos.
