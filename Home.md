@@ -13,6 +13,9 @@ Jheison Usuga Flórez,
 ## Problemática:
 Pocas opciones de sabores que sufren los habitantes de la comunidad educativa respecto a platos típicos internacionales.
 
+##Objetivos:
+Elaborar tacos de buena calidad, dando a conocer un producto nuevo para todos los habitantes que deseen consumir estos alimentos.
+
 ## Alcance:
 Integrantes de la comunidad educativa y demás habitantes del sector.
 
