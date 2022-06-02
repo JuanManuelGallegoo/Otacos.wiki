@@ -1,13 +1,14 @@
 Welcome to the Otacos wiki!
 
-# Integrantes:
+# Nombre del proyecto:
+Otacos.
+
+##  Integrantes:
 Juan Manuel Gallego Casas, <br>
 Juan Felipe Pardo Tamayo, <br>
 Cristian Camilo Quiceno Durango,<br>
 Jheison Usuga Flórez,
 
-Nombre del proyecto:
-Otacos.
 
 Problemática:
 Pocas opciones de sabores que sufren los habitantes de la comunidad educativa respecto a platos típicos internacionales.
