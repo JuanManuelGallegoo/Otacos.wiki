@@ -16,6 +16,17 @@ Pocas opciones de sabores que sufren los habitantes de la comunidad educativa re
 ## Objetivos:
 Elaborar tacos de buena calidad, dando a conocer un producto nuevo para todos los habitantes que deseen consumir estos alimentos.
 
+## Requerimientos:
+Tortillas,
+Carne de res, cerdo, pollo.
+Tomate.
+Cebolla.
+Lechuga.
+Salsas(tomate, rosada, picante, mostaza, mayonesa, et).
+Aguacate.
+Bebidas(limoná, jugos en leche o agua, gaseosas, cervezas, etc).
+Acompañamiento(pan, frijoles, ensalada de frutas, etc).
+
 ## Alcance:
 Integrantes de la comunidad educativa y demás habitantes del sector.
 
