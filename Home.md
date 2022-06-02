@@ -1,6 +1,6 @@
 Welcome to the Otacos wiki!
 
-I# ntegrantes:
+# Integrantes:# 
 Juan Manuel Gallego Casas,
 Juan Felipe Pardo Tamayo,
 Cristian Camilo Quiceno Durango,
