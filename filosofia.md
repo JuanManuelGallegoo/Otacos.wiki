@@ -1,0 +1,1 @@
+nuestra filosofia es: cada persona que llegue a nuestros locales se sientan comodos de estar allì (agregar la anècdota de uno de los fundadores con un sofa) como si estuvieran en el lugar mas tranquilo del mundo, que todos puedan comer a
