@@ -1,1 +1,4 @@
-nuestra filosofia es: cada persona que llegue a nuestros locales se sientan comodos de estar allì (agregar la anècdota de uno de los fundadores con un sofa) como si estuvieran en el lugar mas tranquilo del mundo, que todos puedan comer a
+Nosotros como empresa deseamos que nuestros clientes se sientan satisfechos con la atención,
+calidad, higiene y demás; sin intención que ninguna persona sea denigrada, despreciada o maltratada;
+ya que nuestra filosofía se basa en que Otacos sea accesible para todos y pueda ser un espacio de 
+compartir.
